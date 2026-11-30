@@ -304,7 +304,7 @@
         {
           "name": "block_light.json",
           "format": "JSON",
-          "sha256": "a0bdfe00141e9097640a25ed30576b96a09411897f99859de2754e5783e33a39"
+          "sha256": "da91192a722a2e3ef1575eee97df31220a6221aa534b73b7b25beac584a2e3f8"
         },
         {
           "name": "block_palette.nbt",
@@ -354,7 +354,7 @@
         {
           "name": "entity_definitions.json",
           "format": "JSON",
-          "sha256": "269d478d3848e877a5c06c29a1433baa40fc6bcc5866416f37080105e5a8ae40"
+          "sha256": "d52c6ccfc11871ad30a1607f01f7d7ee7007c58741c872de2e8c38b932309ff4"
         },
         {
           "name": "entity_despawn.json",
@@ -399,7 +399,7 @@
         {
           "name": "recipes.json",
           "format": "JSON",
-          "sha256": "09c2df81ca47860db713bcf5eba473a8ef1b3de6ac4ce2a3af0fb238b127be30"
+          "sha256": "01b686bf781e8c502a3a2562651ae9c719ff5e75d9730ec1120c74f89be0b05d"
         },
         {
           "name": "spawn_rules.json",
