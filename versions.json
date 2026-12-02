@@ -279,7 +279,7 @@
     },
     {
       "protocol": 2225,
-      "minecraftVersion": "1.26.65",
+      "minecraftVersion": "1.26.66",
       "files": [
         {
           "name": "aim_assist.json",
@@ -304,7 +304,7 @@
         {
           "name": "block_light.json",
           "format": "JSON",
-          "sha256": "72b3ea5b3324e6be929fc4b3ff7b75d2471e5cba1b172e3fcb760205014cca39"
+          "sha256": "da91192a722a2e3ef1575eee97df31220a6221aa534b73b7b25beac584a2e3f8"
         },
         {
           "name": "block_palette.nbt",
@@ -354,7 +354,7 @@
         {
           "name": "entity_definitions.json",
           "format": "JSON",
-          "sha256": "269d478d3848e877a5c06c29a1433baa40fc6bcc5866416f37080105e5a8ae40"
+          "sha256": "d52c6ccfc11871ad30a1607f01f7d7ee7007c58741c872de2e8c38b932309ff4"
         },
         {
           "name": "entity_despawn.json",
@@ -399,7 +399,7 @@
         {
           "name": "recipes.json",
           "format": "JSON",
-          "sha256": "0822072d4f9939c3eb27aeace998bd07e85f25032439029bb16638ba262496be"
+          "sha256": "01b686bf781e8c502a3a2562651ae9c719ff5e75d9730ec1120c74f89be0b05d"
         },
         {
           "name": "spawn_rules.json",
