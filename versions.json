@@ -441,7 +441,7 @@
         {
           "name": "biome_definitions.nbt",
           "format": "gzip, big-endian NBT",
-          "sha256": "d574caacdba453058b5e88742f34a6aef7582e571e2448677a212c2f6dc5c18b"
+          "sha256": "3b6dc0e8618c3ecb8b8b203396099bf91064500d29f80dacc80e470503089f1f"
         },
         {
           "name": "block_collision_shapes.json",
@@ -451,17 +451,17 @@
         {
           "name": "block_definitions.nbt",
           "format": "gzip, big-endian NBT",
-          "sha256": "28068cd590ae07b5fbcf51bd9262dbb48d280db12be08f87b5d5bf8981340375"
+          "sha256": "10ce8f57e69f66927cce433731c30d567e81ae65d6122c1ff020f1f99f782a02"
         },
         {
           "name": "block_light.json",
           "format": "JSON",
-          "sha256": "21f110264279663597114fe87658a2a9622167dfa465c24e410b28ced0baff37"
+          "sha256": "eadc3c5acde84b70c4bcc40216f2ed02057d00fe356610316d80ed81f146c2c1"
         },
         {
           "name": "block_palette.nbt",
           "format": "gzip, big-endian NBT",
-          "sha256": "18f02e1c1bd045683c2e88317645c430bf293ea1f2b525ad621df9035d093f19"
+          "sha256": "296c477d463dd2da5df8f6b01c28fc4e23a97cd59f1b39940ad24bec16ea8a5c"
         },
         {
           "name": "block_random_offsets.json",
@@ -521,7 +521,7 @@
         {
           "name": "item_components.nbt",
           "format": "gzip, big-endian NBT",
-          "sha256": "73aa795ddf74b46124678b49229993adf31ad81fda72f3e62c8f6da2d673a241"
+          "sha256": "4dac7929c9c5204b529d97f9a2c24d33d401e368e783ffed3d63c0662bd404d6"
         },
         {
           "name": "item_palette.json",
@@ -551,7 +551,7 @@
         {
           "name": "recipes.json",
           "format": "JSON",
-          "sha256": "a8a40a33ff45806023fce1ac99ea48b6a300cc55d086892749ab078d1f6a9591"
+          "sha256": "f52bdce7b126ebd0bd168dc35633df4b13e0c95d6ded10aa644ddc40f3fbf6f2"
         },
         {
           "name": "spawn_rules.json",
