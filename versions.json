@@ -441,7 +441,7 @@
         {
           "name": "biome_definitions.nbt",
           "format": "gzip, big-endian NBT",
-          "sha256": "d574caacdba453058b5e88742f34a6aef7582e571e2448677a212c2f6dc5c18b"
+          "sha256": "3de9504cd37263bef5b1a0d987ef721f70249eca7d86777269cc2722e01c2a07"
         },
         {
           "name": "block_collision_shapes.json",
